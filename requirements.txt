@@ -1,0 +1,1 @@
+# pandas openpyxl pypdf python-docx pypandoc pytest pytest-xdist pywin32
